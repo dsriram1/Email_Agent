@@ -1,0 +1,6 @@
+{
+  "feeds": ["https://kubernetes.io/feed.xml", "https://www.docker.com/blog/feed/", "https://devops.com/feed/"],
+  "keywords": {"kubernetes": 2, "docker": 2, "devops": 2, "ci/cd": 2, "security": 1, "release": 1},
+  "min_score": 3,
+  "max_items": 10
+}
